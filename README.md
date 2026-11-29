@@ -4,7 +4,7 @@ Agentic engineer who turns expert business and operations judgement into measura
 
 ## Building now
 
-**Ops Bench** (coming soon): an eval of AI agents doing real back-office work: reconciliations, vendor and subscription audits, support ticket triage, contract and invoice extraction, financial ops checks, and stale-resource cleanup decisions. I write the rubrics and gold answers as the domain expert. Structured answers are checked by code, the rest by an LLM judge that is itself checked against my own labels. Each agent gets two scores: did it reach the right business outcome, and did it claim "done" when it hadn't.
+**Ops Bench** (in progress): an eval of AI agents doing real back-office work: reconciliations, vendor and subscription audits, support ticket triage, contract and invoice extraction, financial ops checks, and stale-resource cleanup decisions. I write the rubrics and gold answers as the domain expert. Structured answers are checked by code, the rest by an LLM judge that is itself checked against my own labels. Each agent gets two scores: did it reach the right business outcome, and did it claim "done" when it hadn't.
 
 ## Selected work
 
